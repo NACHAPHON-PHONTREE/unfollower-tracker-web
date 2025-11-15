@@ -14,8 +14,8 @@
   },
   "homepage": "https://github.com/heismauri/unfollower-tracker-web#readme",
   "devDependencies": {
-    "eslint": "7.32.0",
-    "eslint-config-airbnb-base": "14.2.1"
+    "eslint": "9.39.1",
+    "eslint-config-airbnb-base": "15.0.0"
   },
   "dependencies": {
     "bootstrap": "^5.2.3"
